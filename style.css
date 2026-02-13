@@ -1,0 +1,57 @@
+.static{
+    position: static;/*default position is static */
+    background-color:rgb(151, 202, 83);
+    text-align: center;
+}
+*{
+    box-sizing:border-box;
+}
+
+#even{
+    width: 90px;
+    height: 45px;
+    background-color: rgb(206, 41, 41);
+    cursor: pointer;
+}
+
+#odd{
+    width: 90px;
+    height: 45px;
+    background-color: rgb(174, 22, 22);
+    cursor: pointer;
+}
+
+#max{
+    width: 90px;
+    height: 45px;
+    background-color:  rgb(174, 22, 22);
+    cursor: pointer;
+}
+
+#min{
+    width: 90px;
+    height: 45px;
+    background-color:  rgb(174, 22, 22);
+    cursor: pointer;
+}
+
+#rev{
+    width: 90px;
+    height: 45px;
+    background-color:  rgb(174, 22, 22);
+    cursor: pointer;
+}
+
+#input-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 5%;
+    justify-content: space-evenly;
+}
+
+#result {
+    text-align: center;
+    margin-top: 25px;
+    font-size: larger;
+}
